@@ -115,29 +115,34 @@ This repository aims to bring together “everything” about the game and appli
   - [PlayStation 2 July 2005 SDK (version 3.0.3)](https://archive.org/details/PlayStation2July2005SDKversion3.0.3) 
 - PS2SDK Homebrew
   - Libs
-    - [binutils-gdb](https://github.com/ps2dev/binutils-gdb) - Contains various GNU compilers, assemblers, linkers, 
-  debuggers, etc., plus their support routines, definitions, and documentation (GDB)
-    - [FluidSynth](https://github.com/ps2dev/fluidsynth) - Software synthesizer based on the SoundFont 2 specifications
-    - [GCC](https://github.com/ps2dev/gcc) - Contains the GNU Compiler Collection (GCC)
-    - [GSKIT](https://github.com/ps2dev/gsKit) - GSKIT is a C interface to the PS2 Graphics Synthesizer
-    - [libtap](https://github.com/ps2dev/libtap) - Write tests in C
-    - [Lua](https://github.com/ps2dev/lua) - Lua language
-    - [lwip](https://github.com/ps2dev/lwip) - lwIP is a small independent implementation of the TCP/IP protocol suite
-    - [mymc](https://github.com/ps2dev/mymc) - A public domain utility for working with PlayStation 2 memory card images
-    - [newlib](https://github.com/ps2dev/newlib) - Unofficial mirror of sourceware newlib repository
-    - [ps2-packer](https://github.com/ps2dev/ps2-packer) - Create packed ELF files to run on the PS2
-    - [PS2Client](https://github.com/ps2dev/ps2client) - Desktop clients to interact with ps2link and ps2netfs
-    - [ps2dev](https://github.com/ps2dev/ps2dev) - Main PS2 Repo for build the whole environment in your local machine and/or docker image
-    - [PS2ETH](https://github.com/ps2dev/ps2eth) - PS2 Ethernet drivers (incl. SMAP)
-    - [ps2gdb](https://github.com/ps2dev/ps2gdb) - ps2gdbStub is a tcp stub for the gnu debugger
-    - [ps2gl](https://github.com/ps2dev/ps2gl) - ps2gl is an OpenGL*-like API for the ps2
-    - [PS2Link](https://github.com/ps2dev/ps2link) - PS2Link is a 'bootloader' which, used together with an Ethernet driver and a TCP/IP stack, enables you to download and execute software on your PS2
-    - [ps2stuff](https://github.com/ps2dev/ps2stuff) - Library used by ps2gl
-    - [ps2toolchain-dvp](https://github.com/ps2dev/ps2toolchain-dvp) -dvd This program will automatically build and install a DVP compiler which is used in the creation of homebrew software for the Sony PlayStation® 2 videogame system
-    - [ps2toolchain-ee](https://github.com/ps2dev/ps2toolchain-ee) - This program will automatically build and install an EE compiler which is used in the creation of homebrew software for the Sony PlayStation® 2 videogame system
-    - [ps2toolchain-iop](https://github.com/ps2dev/ps2toolchain-iop) - This program will automatically build and install a IOP compiler which is used in the creation of homebrew software for the Sony PlayStation® 2 videogame system
-    - [pthread-embedded](https://github.com/ps2dev/pthread-embedded) ???
-    - [ps2toolchain](https://github.com/ps2dev/ps2toolchain) - This program will automatically build and install a compiler and other tools used in the creation of homebrew software for the Sony PlayStation® 2 videogame system
+    - Vector Unit
+      - [PS2DIS](https://www.ps2-home.com/forum/viewtopic.php?p=81&sid=2b9fb26398eebc8270fe832882016b48#p81) - PS2DIS is a disassembler for PlayStation.
+    - Graphics Synthesizer
+      - [gifscript](https://github.com/F0bes/gifscript) - gifscript, a GS packet transpiler.
+    - Others
+      - [binutils-gdb](https://github.com/ps2dev/binutils-gdb) - Contains various GNU compilers, assemblers, linkers, 
+    debuggers, etc., plus their support routines, definitions, and documentation (GDB)
+      - [FluidSynth](https://github.com/ps2dev/fluidsynth) - Software synthesizer based on the SoundFont 2 specifications
+      - [GCC](https://github.com/ps2dev/gcc) - Contains the GNU Compiler Collection (GCC)
+      - [GSKIT](https://github.com/ps2dev/gsKit) - GSKIT is a C interface to the PS2 Graphics Synthesizer
+      - [libtap](https://github.com/ps2dev/libtap) - Write tests in C
+      - [Lua](https://github.com/ps2dev/lua) - Lua language
+      - [lwip](https://github.com/ps2dev/lwip) - lwIP is a small independent implementation of the TCP/IP protocol suite
+      - [mymc](https://github.com/ps2dev/mymc) - A public domain utility for working with PlayStation 2 memory card images
+      - [newlib](https://github.com/ps2dev/newlib) - Unofficial mirror of sourceware newlib repository
+      - [ps2-packer](https://github.com/ps2dev/ps2-packer) - Create packed ELF files to run on the PS2
+      - [PS2Client](https://github.com/ps2dev/ps2client) - Desktop clients to interact with ps2link and ps2netfs
+      - [ps2dev](https://github.com/ps2dev/ps2dev) - Main PS2 Repo for build the whole environment in your local machine and/or docker image
+      - [PS2ETH](https://github.com/ps2dev/ps2eth) - PS2 Ethernet drivers (incl. SMAP)
+      - [ps2gdb](https://github.com/ps2dev/ps2gdb) - ps2gdbStub is a tcp stub for the gnu debugger
+      - [ps2gl](https://github.com/ps2dev/ps2gl) - ps2gl is an OpenGL*-like API for the ps2
+      - [PS2Link](https://github.com/ps2dev/ps2link) - PS2Link is a 'bootloader' which, used together with an Ethernet driver and a TCP/IP stack, enables you to download and execute software on your PS2
+      - [ps2stuff](https://github.com/ps2dev/ps2stuff) - Library used by ps2gl
+      - [ps2toolchain-dvp](https://github.com/ps2dev/ps2toolchain-dvp) -dvd This program will automatically build and install a DVP compiler which is used in the creation of homebrew software for the Sony PlayStation® 2 videogame system
+      - [ps2toolchain-ee](https://github.com/ps2dev/ps2toolchain-ee) - This program will automatically build and install an EE compiler which is used in the creation of homebrew software for the Sony PlayStation® 2 videogame system
+      - [ps2toolchain-iop](https://github.com/ps2dev/ps2toolchain-iop) - This program will automatically build and install a IOP compiler which is used in the creation of homebrew software for the Sony PlayStation® 2 videogame system
+      - [pthread-embedded](https://github.com/ps2dev/pthread-embedded) ???
+      - [ps2toolchain](https://github.com/ps2dev/ps2toolchain) - This program will automatically build and install a compiler and other tools used in the creation of homebrew software for the Sony PlayStation® 2 videogame system
   - Ports
       - [PS2SDK Ports](https://github.com/ps2dev/ps2sdk-ports) - Ports of useful libraries to PS2SDK
       - Languages
